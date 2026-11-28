@@ -1,0 +1,86 @@
+.dashboard {
+  width: min(1000px, 92dvw);
+  min-height: 100dvh;
+  margin: 0 auto;
+  padding: 2dvh 2dvw;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5dvh;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1dvw;
+  padding-bottom: 1dvh;
+  border-bottom: 1px solid #ccc;
+}
+
+.city-buttons {
+  display: flex;
+  gap: 1dvw;
+  margin-top: 1dvh;
+}
+
+.city-buttons button {
+  padding: 0.6dvh 1.2dvw;
+  border-radius: 6px;
+  border: 1px solid #888;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.city-buttons button[aria-pressed='true'] {
+  font-weight: bold;
+  background: rgba(128, 128, 128, 0.2);
+}
+
+.current-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 1.8dvh 2dvw;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2dvw;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1dvh 1.5dvw;
+}
+
+.metrics > div,
+.forecast-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4dvh;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 1dvh;
+}
+
+.forecast-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.2dvw;
+}
+
+.forecast-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 1.4dvh 1.2dvw;
+}
+
+.error-message {
+  color: red;
+}
